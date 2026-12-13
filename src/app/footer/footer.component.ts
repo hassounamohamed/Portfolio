@@ -16,7 +16,7 @@ export class FooterComponent {
 
   copyToClipboard(text: string) {
     navigator.clipboard.writeText(text).then(() => {
-      this.showToast('📋 Copied to clipboard!');
+      this.showToast('Copied to clipboard!');
     });
   }
 
